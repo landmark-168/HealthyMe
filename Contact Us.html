@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Contact Us - HealthyMe</title>
+<link rel="icon" type="image/png" href="img/hhh.png">
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Prompt:wght@400;600;700&display=swap');
+
+body { 
+  font-family:'Prompt',sans-serif; 
+  margin:0; 
+  padding:0; 
+  background:#f5f0ff; /* โทนม่วงอ่อน */
+  color:#4b0082; 
+}
+
+/* Navbar */
+.navbar {
+  background:#fff;
+  display:flex;
+  flex-wrap:wrap;
+  align-items:center;
+  justify-content:space-between;
+  padding:12px 24px;
+  border-bottom:2px solid #d1c4e9;
+  box-shadow:0 4px 8px rgba(150,123,182,0.1);
+  border-radius:0 0 12px 12px;
+}
+.navbar .logo { display:flex; align-items:center; text-decoration:none; }
+.navbar .logo img { height:36px; margin-right:12px; }
+.navbar .logo span { font-weight:bold; color:#6a1b9a; font-size:20px; }
+.navbar .menu { display:flex; flex-wrap:wrap; gap:18px; }
+.navbar .menu a { text-decoration:none; color:#4b0082; font-weight:600; padding:6px 12px; border-radius:6px; transition:0.3s; }
+.navbar .menu a:hover { background:#f3e5f5; color:#9c27b0; }
+.navbar .menu img { border-radius:50%; }
+
+/* Container */
+.container { 
+  max-width:800px; 
+  margin:50px auto; 
+  background:#fff; 
+  padding:30px; 
+  border-radius:16px; 
+  box-shadow:0 8px 20px rgba(150,123,182,0.15); 
+}
+h2 { text-align:center; color:#6a1b9a; margin-bottom:30px; }
+.contact-info { margin-top:30px; }
+.info-item { margin-bottom:20px; line-height:1.6; }
+.info-item strong { color:#4b0082; display:inline-block; width:100px; }
+.contact-form { margin-top:40px; }
+.contact-form h3 { text-align:center; color:#6a1b9a; margin-bottom:20px; }
+.contact-form label { display:block; margin-bottom:5px; font-weight:bold; }
+.contact-form input, .contact-form textarea { width:100%; padding:12px; margin-bottom:20px; border-radius:8px; border:1px solid #ccc; font-family:inherit; }
+.contact-form input:focus, .contact-form textarea:focus { border-color:#9c27b0; box-shadow:0 0 5px rgba(156,39,176,0.3); outline:none; }
+
+/* Button */
+.contact-form button { 
+  background:linear-gradient(90deg,#ba68c8,#9c27b0); 
+  color:white; 
+  border:none; 
+  padding:12px 25px; 
+  font-size:16px; 
+  border-radius:8px; 
+  cursor:pointer; 
+  transition:0.3s; 
+}
+.contact-form button:hover { 
+  transform:translateY(-2px); 
+  box-shadow:0 6px 12px rgba(150,123,182,0.3); 
+}
+
+/* Responsive */
+@media(max-width:768px){
+  .navbar { flex-direction:column; align-items:flex-start; }
+  .navbar .menu { flex-direction:column; gap:10px; margin-top:10px; }
+}
+</style>
+</head>
+<body>
+
+<!-- Navbar -->
+<div class="navbar">
+  <a href="Home.php" class="logo">
+    <img src="img/hhh.png" alt="HealthyMe Logo">
+    <span>HealthyMe</span>
+  </a>
+  <div class="menu">
+    <a href="home.php">หน้าแรก</a>
+    <a href="Food.php">อาหาร</a>
+    <a href="โปรแกรมออกกำลังกาย.php">โปรแกรมออกกำลังกาย</a>
+    <a href="Contact Us.html">Contact Us</a>
+    <a href="About Us.html">About Us</a>
+    <a href="user.html"><img src="https://cdn-icons-png.flaticon.com/512/747/747376.png" width="28" /></a>
+  </div>
+</div>
+
+<!-- Content -->
+<div class="container">
+  <h2>ติดต่อเรา</h2>
+
+  <div class="contact-info">
+    <div class="info-item">
+      <strong>ที่อยู่:</strong> สำนักวิชาศาสตร์และศิลป์ดิจิทัล สาขาวิทยาการสารสนเทศ
+      <div>มหาวิทยาลัยเทคโนโลยีสุรนารี 111 ถนนมหาวิทยาลัย ตำบลสุรนารี อำเภอเมือง จังหวัดนครราชสีมา 30000</div>
+    </div>
+    <div class="info-item"><strong>โทรศัพท์:</strong> 099-999-9999</div>
+    <div class="info-item"><strong>อีเมล:</strong> example@email.com</div>
+  </div>
+
+  <div class="contact-form">
+    <h3>ส่งข้อความหาเรา</h3>
+    <form action="#" method="post">
+      <label for="name">ชื่อของคุณ</label>
+      <input type="text" id="name" name="name" required>
+
+      <label for="email">อีเมล</label>
+      <input type="email" id="email" name="email" required>
+
+      <label for="message">ข้อความ</label>
+      <textarea id="message" name="message" rows="5" required></textarea>
+
+      <button type="submit">ส่งข้อความ</button>
+    </form>
+  </div>
+</div>
+
+</body>
+</html>

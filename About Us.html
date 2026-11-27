@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>About Us - HealthyMe</title>
+<link rel="icon" type="image/png" href="img/hhh.png">
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Prompt:wght@400;600;700&display=swap');
+
+body{ 
+    font-family:'Prompt',sans-serif;
+    margin:0;
+    padding:0;
+    background:#f5f0ff; /* โทนม่วงอ่อน */
+    color:#4b0082;
+}
+
+/* Navbar */
+.navbar{
+    background:#fff;
+    display:flex;
+    flex-wrap:wrap;
+    align-items:center;
+    justify-content:space-between;
+    padding:12px 24px;
+    border-bottom:2px solid #d1c4e9;
+    box-shadow:0 4px 8px rgba(150,123,182,0.1);
+    border-radius:0 0 12px 12px;
+}
+.navbar .logo{
+    display:flex;
+    align-items:center;
+    text-decoration:none;
+}
+.navbar .logo img{height:36px;margin-right:12px;}
+.navbar .logo span{font-weight:bold;color:#6a1b9a;font-size:20px;}
+.navbar .menu{
+    display:flex;
+    flex-wrap:wrap;
+    gap:18px;
+}
+.navbar .menu a{
+    text-decoration:none;
+    color:#4b0082;
+    font-weight:600;
+    padding:6px 12px;
+    border-radius:6px;
+    transition:0.3s;
+}
+.navbar .menu a:hover{
+    background:#f3e5f5;
+    color:#9c27b0;
+}
+.navbar .menu img{
+    border-radius:50%;
+}
+
+/* About Container */
+.about-container{
+    max-width:1000px;
+    margin:50px auto;
+    background:#fff;
+    padding:40px;
+    border-radius:16px;
+    box-shadow:0 8px 20px rgba(150,123,182,0.15);
+}
+.about-container h2{
+    text-align:center;
+    color:#6a1b9a;
+    margin-bottom:30px;
+}
+.about-content{
+    display:flex;
+    flex-wrap:wrap;
+    gap:40px;
+    align-items:center;
+    justify-content:center;
+}
+.about-image img{
+    width:100%;
+    border-radius:12px;
+    box-shadow:0 4px 12px rgba(150,123,182,0.2);
+    transition:transform 0.3s, box-shadow 0.3s;
+}
+.about-image img:hover{
+    transform:scale(1.05);
+    box-shadow:0 8px 20px rgba(150,123,182,0.3);
+}
+.about-text{
+    flex:2;
+    min-width:300px;
+    font-size:18px;
+    line-height:1.7;
+    color:#4b0082;
+}
+
+/* Responsive */
+@media(max-width:768px){
+    .about-content{
+        flex-direction:column;
+    }
+    .navbar{
+        flex-direction:column;
+        align-items:flex-start;
+    }
+    .navbar .menu{
+        flex-direction:column;
+        gap:10px;
+        margin-top:10px;
+    }
+}
+</style>
+</head>
+<body>
+
+<div class="navbar">
+  <a href="Home.php" class="logo">
+    <img src="img/hhh.png" alt="HealthyMe Logo">
+    <span>HealthyMe</span>
+  </a>
+  <div class="menu">
+    <a href="home.php">หน้าแรก</a>
+    <a href="Food.php">อาหาร</a>
+    <a href="โปรแกรมออกกำลังกาย.php">โปรแกรมออกกำลังกาย</a>
+    <a href="Contact Us.html">Contact Us</a>
+    <a href="About Us.html">About Us</a>
+    <a href="user.html"><img src="https://cdn-icons-png.flaticon.com/512/747/747376.png" width="28" /></a>
+  </div>
+</div>
+
+<div class="about-container">
+  <h2>เกี่ยวกับเรา</h2>
+  <div class="about-content">
+    <div class="about-image">
+      <img src="img/Mart.jpg" alt="ทีมงาน HealthyMe">
+    </div>
+    <div class="about-text">
+      <p><strong>HealthyMe</strong> คือแพลตฟอร์มสำหรับผู้ที่ใส่ใจสุขภาพ โดยเรามุ่งเน้นให้ข้อมูลและโปรแกรมที่ช่วยให้คุณออกกำลังกายและดูแลร่างกายได้อย่างมีประสิทธิภาพ
+      <br><br>
+      ทีมงานของเราประกอบด้วยผู้เชี่ยวชาญด้านสุขภาพ ฟิตเนส และโภชนาการ เพื่อให้คำแนะนำที่ถูกต้องและเหมาะสมกับทุกคน
+      <br><br>
+      เราตั้งใจสร้างพื้นที่ออนไลน์ที่คุณสามารถเรียนรู้และเริ่มต้นฟิตเนสได้อย่างมั่นใจ
+      </p>
+    </div>
+  </div>
+</div>
+
+</body>
+</html>
